@@ -18,7 +18,7 @@ jobs:
         with:
           submodules: true
 
-      - name: Update reviewdog and create PR
+      - name: Update version and create PR (reviewdog)
         uses: reviewdog/action-depup/with-pr@a03fa2103b273193becba8cca43a992b9173f5dc # v1.6.7
         with:
           file: action.yml
